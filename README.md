@@ -29,7 +29,7 @@ This system analyzes movie data and uses algorithms such as collaborative filter
 Follow these steps to run the Movie Recommendation System:
 
 1. **Clone the Repository**
-git clone https://github.com/Hero7576/Movie-Recommendation-System.git
+git clone https://github.com/Hero7567/Movie-Recommendation-System
 3. **Create and Activate Virtual Environment**
 python -m venv venv
 source venv/bin/activate # On Windows: venv\Scripts\activate
